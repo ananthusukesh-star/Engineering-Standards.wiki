@@ -1,4 +1,4 @@
-# Software Requirements Specification (SRS)
+!<img width="1920" height="1080" alt="UI-PMS-001-A_Patient_Management" src="https://github.com/user-attachments/assets/f886a3c9-16b4-40ed-98d4-9fa3eb4c4c9f" />)# Software Requirements Specification (SRS)
 
 ## Patient Management System
 
